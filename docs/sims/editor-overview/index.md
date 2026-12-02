@@ -1,7 +1,7 @@
 ---
 title: "Scratch Editor Overview"
 description: "Interactive p5.js diagram of the Scratch editor layout: hover or click regions like the Stage, Blocks Palette, Code Area, Sprite Pane, and Tabs to see descriptions and workflow connections."
-image: /sims/editor-overview/editor-overview.png
+image: sims/editor-overview/editor-overview.png
 og:image: /sims/editor-overview/editor-overview.png
 twitter:image: /sims/editor-overview/editor-overview.png
 social:

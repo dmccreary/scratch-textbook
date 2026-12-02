@@ -1,7 +1,7 @@
 ---
 title: "Interactive Coordinate Explorer"
 description: "Interactive p5.js coordinate plane: move the mouse or click the stage to place a star sprite and see its (x, y) coordinates and quadrant update live, plus a quiz mode that scores target clicks."
-image: /sims/coordinate-explorer/coordinate-explorer.png
+image: sims/coordinate-explorer/coordinate-explorer.png
 og:image: /sims/coordinate-explorer/coordinate-explorer.png
 twitter:image: /sims/coordinate-explorer/coordinate-explorer.png
 social:

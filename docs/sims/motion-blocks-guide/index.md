@@ -1,7 +1,7 @@
 ---
 title: "Motion Blocks Visual Guide"
 description: "Browsable reference of 15 Scratch Motion blocks, filterable by category (Basic, Position, Direction, Change, Reporter) and searchable by name or description."
-image: /sims/motion-blocks-guide/motion-blocks-guide.png
+image: sims/motion-blocks-guide/motion-blocks-guide.png
 og:image: /sims/motion-blocks-guide/motion-blocks-guide.png
 twitter:image: /sims/motion-blocks-guide/motion-blocks-guide.png
 social:

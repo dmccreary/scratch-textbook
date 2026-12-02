@@ -1,7 +1,7 @@
 ---
 title: "Coordinate Reporters in Action"
 description: "Interactive p5.js MicroSim showing Scratch's x position and y position reporters: click the stage to move a sprite and watch live x/y readouts, an optional motion path, and mouse-follow mode."
-image: /sims/coordinate-reporters/coordinate-reporters.png
+image: sims/coordinate-reporters/coordinate-reporters.png
 og:image: /sims/coordinate-reporters/coordinate-reporters.png
 twitter:image: /sims/coordinate-reporters/coordinate-reporters.png
 social:

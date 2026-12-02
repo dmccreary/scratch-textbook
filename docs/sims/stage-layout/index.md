@@ -1,7 +1,7 @@
 ---
 title: "Stage Layout and Boundaries"
 description: "A sprite moves on the 480x360 Scratch stage and bounces, stops, or wraps at the edges based on a dropdown choice, with pause, reset, click-to-place, a speed slider, and grid and coordinate toggles."
-image: /sims/stage-layout/stage-layout.png
+image: sims/stage-layout/stage-layout.png
 og:image: /sims/stage-layout/stage-layout.png
 twitter:image: /sims/stage-layout/stage-layout.png
 social:

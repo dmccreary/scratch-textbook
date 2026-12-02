@@ -2,6 +2,8 @@
 title: 'Scratch Programming for Kids'
 description: 'An interactive textbook teaching Scratch programming to young learners (ages 8-12) through games, stories, and creative projects'
 image: img/cover.png
+social:
+   cards: false
 ---
 
 # Scratch Programming for Kids

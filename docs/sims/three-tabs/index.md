@@ -1,7 +1,7 @@
 ---
 title: "Three Tabs Explained"
 description: "Shows how a Scratch sprite owns its Code, Costumes, and Sounds tabs; buttons switch between an overview of all three and a detailed view of each tab, describing its purpose and key features."
-image: /sims/three-tabs/three-tabs.png
+image: sims/three-tabs/three-tabs.png
 og:image: /sims/three-tabs/three-tabs.png
 twitter:image: /sims/three-tabs/three-tabs.png
 social:

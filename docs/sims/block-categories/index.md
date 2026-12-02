@@ -1,7 +1,7 @@
 ---
 title: "Block Categories"
 description: "Interactive infographic of Scratch's 10 color-coded block categories. Click a card to expand its example blocks, or use Expand All / Collapse All to explore every category at once."
-image: /sims/block-categories/block-categories.png
+image: sims/block-categories/block-categories.png
 og:image: /sims/block-categories/block-categories.png
 twitter:image: /sims/block-categories/block-categories.png
 social:

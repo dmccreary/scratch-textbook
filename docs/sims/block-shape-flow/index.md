@@ -1,7 +1,7 @@
 ---
 title: "Block Shape Flow"
 description: "Interactive diagram showing how Scratch block shapes connect in a script: a hat block starts it, stack blocks act in sequence, and reporter/boolean blocks plug into slots. Hover to highlight blocks."
-image: /sims/block-shape-flow/block-shape-flow.png
+image: sims/block-shape-flow/block-shape-flow.png
 og:image: /sims/block-shape-flow/block-shape-flow.png
 twitter:image: /sims/block-shape-flow/block-shape-flow.png
 social:

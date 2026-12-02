@@ -1,7 +1,7 @@
 ---
 title: "Loop Comparison"
 description: "Animated comparison of Scratch's repeat, forever, and repeat until loops, controlled with loop-select buttons, Start/Pause/Reset, and a speed slider."
-image: /sims/loop-comparison/loop-comparison.png
+image: sims/loop-comparison/loop-comparison.png
 og:image: /sims/loop-comparison/loop-comparison.png
 twitter:image: /sims/loop-comparison/loop-comparison.png
 social:

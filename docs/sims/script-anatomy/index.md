@@ -1,7 +1,7 @@
 ---
 title: "Script Anatomy"
 description: "Interactive diagram of a five-block Scratch script showing how hat and stack blocks snap together; hover any block to reveal its description via a toggleable checkbox."
-image: /sims/script-anatomy/script-anatomy.png
+image: sims/script-anatomy/script-anatomy.png
 og:image: /sims/script-anatomy/script-anatomy.png
 twitter:image: /sims/script-anatomy/script-anatomy.png
 social:

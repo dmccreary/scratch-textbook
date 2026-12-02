@@ -1,7 +1,7 @@
 ---
 title: "Block Shapes"
 description: "Interactive gallery of Scratch's five block shapes (hat, stack, reporter, boolean, cap). Hover a card to see example blocks for that shape, or click to pin it open."
-image: /sims/block-shapes/block-shapes.png
+image: sims/block-shapes/block-shapes.png
 og:image: /sims/block-shapes/block-shapes.png
 twitter:image: /sims/block-shapes/block-shapes.png
 social:

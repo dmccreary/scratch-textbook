@@ -1,7 +1,7 @@
 ---
 title: "Stage Coordinate System"
 description: "Click anywhere on the Scratch stage to move a sprite and see its live x, y coordinates and quadrant; buttons jump to the center or corners, and checkboxes toggle the grid, labels, and quadrants."
-image: /sims/stage-coordinates/stage-coordinates.png
+image: sims/stage-coordinates/stage-coordinates.png
 og:image: /sims/stage-coordinates/stage-coordinates.png
 twitter:image: /sims/stage-coordinates/stage-coordinates.png
 social:

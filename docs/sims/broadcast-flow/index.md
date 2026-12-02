@@ -1,7 +1,7 @@
 ---
 title: "Broadcast Flow"
 description: "Interactive diagram of Scratch's broadcast system. Pick a message and click Trigger Broadcast to animate it flowing from a sender sprite to its receivers, with sync mode and code snippets."
-image: /sims/broadcast-flow/broadcast-flow.png
+image: sims/broadcast-flow/broadcast-flow.png
 og:image: /sims/broadcast-flow/broadcast-flow.png
 twitter:image: /sims/broadcast-flow/broadcast-flow.png
 social:
