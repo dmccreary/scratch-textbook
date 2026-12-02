@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/scratch-textbook/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![p5.js](https://img.shields.io/badge/p5.js-ED225D?logo=p5.js&logoColor=white)](https://p5js.org/)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [dmccreary.github.io/scratch-textbook](https:
 
 **Scratch Programming for Kids** is an interactive, AI-generated intelligent textbook that teaches visual programming to young learners ages 8–12 (grades 3–6) through games, stories, and creative projects. No prior coding experience is assumed — just curiosity, basic computer literacy, and a willingness to experiment.
 
-The book follows the **Creative Computing framework** (*Imagine → Create → Play → Share → Reflect*) and spirals through core computational thinking concepts — sequencing, events, loops, conditionals, variables, and broadcasting — building toward a capstone game project. Built with MkDocs Material, it's organized around a 226-concept learning graph that sequences topics in proper prerequisite order, and features 14 interactive p5.js MicroSims that let readers explore ideas like the stage coordinate system, block shapes, and script flow hands-on rather than just reading about them.
+The book follows the **Creative Computing framework** (*Imagine → Create → Play → Share → Reflect*) and spirals through core computational thinking concepts — sequencing, events, loops, conditionals, variables, and broadcasting — building toward a capstone game project. Built with MkDocs Material (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it's organized around a 226-concept learning graph that sequences topics in proper prerequisite order, and features 14 interactive p5.js MicroSims that let readers explore ideas like the stage coordinate system, block shapes, and script flow hands-on rather than just reading about them.
 
 A friendly mascot, **Scratch the Cat**, appears throughout the book to guide, encourage, and celebrate with readers as they learn. The content is aligned with CSTA K–12 Computer Science Standards, making it usable by parents, classroom teachers, and after-school coding clubs alike.
 
@@ -50,23 +51,23 @@ This project uses MkDocs with the Material theme:
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical
 ```
 
 ### Build and Serve Locally
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Then open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Book
 
@@ -146,6 +147,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library powering the interactive MicroSims
 - **[Scratch](https://scratch.mit.edu/)** by the MIT Media Lab — the visual programming environment this book teaches
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content generation
